@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"  # yt-dlp dropped 3.10 in Oct 2026
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "open-social-research-skills contributors" }]
+authors = [{ name = "Isha0206" }]
 keywords = ["social media", "influencer", "instagram", "tiktok", "youtube", "agent skills", "research"]
 classifiers = [
     "Programming Language :: Python :: 3",

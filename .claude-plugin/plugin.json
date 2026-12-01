@@ -1,9 +1,9 @@
 {
   "name": "open-social-research-skills",
   "description": "Free, open-source social media research skills for AI agents: influencer screening, outlier posts, transcripts, comments, competitor and ad library research. No paid API.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
-    "name": "open-social-research-skills contributors"
+    "name": "Isha0206"
   },
   "homepage": "https://github.com/Isha0206/open-social-research-skills",
   "repository": "https://github.com/Isha0206/open-social-research-skills",

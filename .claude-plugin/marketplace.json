@@ -1,12 +1,12 @@
 {
   "name": "open-social-research-skills",
   "owner": {
-    "name": "open-social-research-skills contributors",
+    "name": "Isha0206",
     "url": "https://github.com/Isha0206/open-social-research-skills"
   },
   "metadata": {
     "description": "Free, open-source social media research skills for AI agents. No paid API.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "repository": "https://github.com/Isha0206/open-social-research-skills"
   },
   "plugins": [
