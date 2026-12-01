@@ -1,0 +1,486 @@
+{
+ "data": {
+  "user": {
+   "biography": "Mami von 2 🇨🇭 | Wandern mit Kindern in der Zentralschweiz | Zürich\nZusammenarbeit: hallo@example.ch",
+   "bio_links": [
+    {
+     "title": "Shop",
+     "url": "https://example-bergfamilie.ch/shop",
+     "link_type": "external"
+    }
+   ],
+   "external_url": "https://linktr.ee/example.bergfamilie",
+   "edge_followed_by": {
+    "count": 24500
+   },
+   "edge_follow": {
+    "count": 610
+   },
+   "full_name": "Lena | Familie & Berge (Example)",
+   "id": "7001",
+   "is_business_account": false,
+   "is_professional_account": true,
+   "category_name": "Digital creator",
+   "business_category_name": null,
+   "is_private": false,
+   "is_verified": false,
+   "username": "example.bergfamilie",
+   "edge_owner_to_timeline_media": {
+    "count": 812,
+    "page_info": {
+     "has_next_page": true,
+     "end_cursor": "x"
+    },
+    "edges": [
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31108708489496365",
+       "shortcode": "CPIN0001",
+       "is_video": true,
+       "taken_at_timestamp": 1754042400,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Unser Velo-Ausflug am Zürichsee 🚲 Wer kommt mit?"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 420
+       },
+       "edge_liked_by": {
+        "count": 15800
+       },
+       "edge_media_preview_like": {
+        "count": 15800
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "product_type": "clips",
+       "video_view_count": 290000,
+       "video_play_count": 310000,
+       "timeline_pinned_user_ids": [
+        7001
+       ]
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31385980055290631",
+       "shortcode": "CREL0002",
+       "is_video": true,
+       "taken_at_timestamp": 1795543200,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Hüt simmer go wandere mit de Chind ⛰️ #wandernmitkindern #zentralschweiz"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 38
+       },
+       "edge_liked_by": {
+        "count": 640
+       },
+       "edge_media_preview_like": {
+        "count": 640
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": {
+        "id": "1",
+        "name": "Luzern, Switzerland",
+        "slug": "luzern"
+       },
+       "product_type": "clips",
+       "video_view_count": 19000,
+       "video_play_count": 21000
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphImage",
+       "id": "31356888009874392",
+       "shortcode": "CIMG0003",
+       "is_video": false,
+       "taken_at_timestamp": 1795370400,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Herbstferien-Tipp: die schönsten Familienwege im Kanton Luzern. Was isch eure Lieblingstour? #familienwandern"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 41
+       },
+       "edge_liked_by": {
+        "count": 520
+       },
+       "edge_media_preview_like": {
+        "count": 520
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphSidecar",
+       "id": "31993765513345885",
+       "shortcode": "CCAR0004",
+       "is_video": false,
+       "taken_at_timestamp": 1795197600,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Werbung | Unsere neuen Wanderschuhe von @example.outdoorbrand 🥾 Mit dem Code LENA15 spart ihr 15% bis Sonntag. #anzeige"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 95
+       },
+       "edge_liked_by": {
+        "count": 410
+       },
+       "edge_media_preview_like": {
+        "count": 410
+       },
+       "edge_media_to_tagged_user": {
+        "edges": [
+         {
+          "node": {
+           "user": {
+            "username": "example.outdoorbrand"
+           },
+           "x": 0.5,
+           "y": 0.5
+          }
+         }
+        ]
+       },
+       "location": null
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31188348603801866",
+       "shortcode": "CREL0005",
+       "is_video": true,
+       "taken_at_timestamp": 1795024800,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "3 Snacks für unterwegs 🍎 #znüni"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 22
+       },
+       "edge_liked_by": {
+        "count": 590
+       },
+       "edge_media_preview_like": {
+        "count": 590
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "product_type": "clips",
+       "video_play_count": 18500
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31003558560790265",
+       "shortcode": "CREL0006",
+       "is_video": true,
+       "taken_at_timestamp": 1794765600,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Bezahlte Partnerschaft mit @example.outdoorbrand – Regenjacken-Test im Nebel 🌧️"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 12
+       },
+       "edge_liked_by": {
+        "count": 300
+       },
+       "edge_media_preview_like": {
+        "count": 300
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "product_type": "clips",
+       "video_play_count": 9800,
+       "is_paid_partnership": true,
+       "edge_media_to_sponsor_user": {
+        "edges": [
+         {
+          "node": {
+           "sponsor": {
+            "username": "example.outdoorbrand",
+            "id": "8801"
+           }
+          }
+         }
+        ]
+       }
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphImage",
+       "id": "31941265928720974",
+       "shortcode": "CIMG0007",
+       "is_video": false,
+       "taken_at_timestamp": 1794506400,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Familienzeit ❤️"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 30
+       },
+       "edge_liked_by": {
+        "count": 0
+       },
+       "edge_media_preview_like": {
+        "count": 0
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "like_and_view_counts_disabled": true
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31723241850899279",
+       "shortcode": "CREL0008",
+       "is_video": true,
+       "taken_at_timestamp": 1794333600,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Collab mit @example.wanderpapa: unsere Top 5 Hütten mit Spielplatz 🏔️"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 140
+       },
+       "edge_liked_by": {
+        "count": 2100
+       },
+       "edge_media_preview_like": {
+        "count": 2100
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "product_type": "clips",
+       "video_play_count": 65000,
+       "coauthor_producers": [
+        {
+         "id": "1",
+         "username": "example.bergfamilie"
+        },
+        {
+         "id": "2",
+         "username": "example.wanderpapa"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphImage",
+       "id": "31753946331144489",
+       "shortcode": "CIMG0009",
+       "is_video": false,
+       "taken_at_timestamp": 1794074400,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Sonntagszmorge auf der Alp ☀️"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 25
+       },
+       "edge_liked_by": {
+        "count": 480
+       },
+       "edge_media_preview_like": {
+        "count": 480
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphVideo",
+       "id": "31175892783986298",
+       "shortcode": "CREL0010",
+       "is_video": true,
+       "taken_at_timestamp": 1793901600,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Packliste für Familienwanderungen ✅ Speichern!"
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 18
+       },
+       "edge_liked_by": {
+        "count": 450
+       },
+       "edge_media_preview_like": {
+        "count": 450
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null,
+       "product_type": "clips",
+       "video_play_count": 15000
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphImage",
+       "id": "31434265986372184",
+       "shortcode": "CIMG0011",
+       "is_video": false,
+       "taken_at_timestamp": 1793642400,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Merci vielmal für 24k! 🥹 Ihr seid die Besten."
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 33
+       },
+       "edge_liked_by": {
+        "count": 505
+       },
+       "edge_media_preview_like": {
+        "count": 505
+       },
+       "edge_media_to_tagged_user": {
+        "edges": []
+       },
+       "location": null
+      }
+     },
+     {
+      "node": {
+       "__typename": "GraphSidecar",
+       "id": "31324514461522694",
+       "shortcode": "CCAR0012",
+       "is_video": false,
+       "taken_at_timestamp": 1793383200,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Gewinnspiel! Wir verlosen 2 Kinderrucksäcke von @example.kidsgear. Teilnahme bis Freitag."
+          }
+         }
+        ]
+       },
+       "edge_media_to_comment": {
+        "count": 60
+       },
+       "edge_liked_by": {
+        "count": 700
+       },
+       "edge_media_preview_like": {
+        "count": 700
+       },
+       "edge_media_to_tagged_user": {
+        "edges": [
+         {
+          "node": {
+           "user": {
+            "username": "example.kidsgear"
+           },
+           "x": 0.5,
+           "y": 0.5
+          }
+         },
+         {
+          "node": {
+           "user": {
+            "username": "example.wanderpapa"
+           },
+           "x": 0.5,
+           "y": 0.5
+          }
+         }
+        ]
+       },
+       "location": null
+      }
+     }
+    ]
+   }
+  }
+ },
+ "status": "ok"
+}

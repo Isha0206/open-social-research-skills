@@ -1,0 +1,71 @@
+# Example fit criteria for a fictional DACH outdoor-gear brand.
+# Copy this file, swap in your own keywords and thresholds, and pass it with --criteria.
+# Every criterion is optional. Weights are relative. Criteria without data are left out of the
+# average (not scored as zero), and the result says how much of the weight had data.
+
+[meta]
+name = "Example: outdoor gear, DACH micro-creators"
+
+[tiers]
+A = 70          # score >= 70
+B = 50          # score >= 50
+fallback = "C"  # everything below
+
+[criteria.niche]
+weight = 3
+# Substring match on captions, hashtags and bio, so word stems catch German compounds:
+# "wander" matches "Wanderschuhe", "Familienwanderung" and "#wandernmitkindern".
+keywords = ["wander", "berg", "hütte", "alp", "outdoor", "hiking", "trail", "camping", "klettern"]
+target_share = 0.4   # full marks when 40% of recent posts are on-niche; a bio match adds a bonus
+
+[criteria.engagement_rate]
+weight = 2
+target = 0.03        # median (likes + comments) / followers
+
+[criteria.geo]
+weight = 2
+accept = ["CH", "DE", "AT"]
+
+[criteria.language]
+weight = 1
+accept = ["de"]
+target_share = 0.6
+
+[criteria.followers]
+weight = 1
+min = 5000
+max = 150000
+
+[criteria.ad_load]
+weight = 1
+max_share = 0.35     # share of recent posts with an ad disclosure or paid-partnership label
+
+[criteria.activity]
+weight = 1
+max_days_since_post = 21
+
+# Optional: a professional qualification in the name or bio (scores 1 if any keyword matches).
+# [criteria.credential]
+# weight = 3
+# keywords = ["bergführer", "wanderleiter", "guide"]
+# score_without = 0
+
+# Optional: sells with discount codes (captions only; codes in Stories are invisible, hence a floor).
+# [criteria.codes]
+# weight = 1
+# target_share = 0.1
+# floor = 0.3
+
+# Optional: do followers engage with ad posts? Median ad-post engagement / median of other posts.
+# [criteria.ad_response]
+# weight = 2
+# target = 0.7
+
+# Optional for video-first platforms (TikTok, YouTube Shorts, Reels-heavy accounts):
+# [criteria.video_view_rate]
+# weight = 2
+# target = 0.3       # median video views / followers
+
+[flags]
+# Brand-safety words: flagged for a human to check, never silently scored.
+exclude_keywords = ["casino", "onlyfans", "crypto signals"]

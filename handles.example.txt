@@ -1,0 +1,5 @@
+# One handle or profile URL per line. Lines starting with # are ignored.
+# These are placeholders: replace them with real handles before running.
+@example.creator.one
+https://www.instagram.com/example.creator.two/
+example.creator.three

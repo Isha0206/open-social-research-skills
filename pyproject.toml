@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socialfetch"
+version = "0.1.1"
+description = "Free, open-source data layer for social media research agent skills: public profiles, posts, comments and transcripts without a paid scraping API."
+readme = "README.md"
+requires-python = ">=3.11"  # yt-dlp dropped 3.10 in Oct 2026
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "open-social-research-skills contributors" }]
+keywords = ["social media", "influencer", "instagram", "tiktok", "youtube", "agent skills", "research"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+# Instagram fallback + logged-in deep access (pagination, comments)
+instagram = ["instaloader>=4.16"]
+# TikTok + YouTube via yt-dlp; curl-cffi gives browser-like TLS, deno solves YouTube JS challenges
+video = ["yt-dlp[default,curl-cffi,deno]>=2026.11.23"]
+# Local speech-to-text for reels/TikToks/shorts without captions
+transcribe = ["faster-whisper>=1.1"]
+all = ["socialfetch[instagram,video,transcribe]"]
+dev = ["pytest>=8", "ruff>=0.6", "pyyaml>=6"]
+
+[project.scripts]
+socialfetch = "socialfetch.cli:main"
+
+[project.urls]
+Upstream = "https://github.com/ScrapeCreators/social-media-research-skills"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "SIM905"]

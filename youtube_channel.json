@@ -1,0 +1,47 @@
+{
+ "id": "UCexampleexampleexample1",
+ "title": "Example Familienkanal - Videos",
+ "_type": "playlist",
+ "channel": "Example Familienkanal",
+ "channel_id": "UCexampleexampleexample1",
+ "uploader_id": "@examplefamilienkanal",
+ "channel_url": "https://www.youtube.com/channel/UCexampleexampleexample1",
+ "channel_follower_count": 88000,
+ "channel_is_verified": false,
+ "description": "Familienleben in der Schweiz. Neue Videos jeden Sonntag.",
+ "tags": [
+  "familie",
+  "schweiz"
+ ],
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "vid000001",
+   "url": "https://www.youtube.com/watch?v=vid000001",
+   "title": "Unser Wochenende in Bern",
+   "view_count": 42000,
+   "duration": 812,
+   "upload_date": "20261122"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "vid000002",
+   "url": "https://www.youtube.com/watch?v=vid000002",
+   "title": "Kinderzimmer Makeover",
+   "view_count": 18000,
+   "duration": 640,
+   "timestamp": 1794744000
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "vid000003",
+   "url": "https://www.youtube.com/watch?v=vid000003",
+   "title": "Q&A",
+   "view_count": 21000,
+   "duration": 1200
+  }
+ ]
+}
