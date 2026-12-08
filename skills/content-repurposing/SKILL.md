@@ -6,7 +6,7 @@ compatibility: Source material via the open-source socialfetch CLI (see the soci
 allowed-tools: Bash, Read, Write, WebFetch, WebSearch
 metadata:
   version: "0.1.0"
-  adapted-from: "ScrapeCreators/social-media-research-skills (MIT)"
+  adapted-from: "MIT-licensed work; original notice in the repository LICENSE"
 ---
 
 # Content Repurposing

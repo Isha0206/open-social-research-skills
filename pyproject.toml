@@ -36,7 +36,8 @@ dev = ["pytest>=8", "ruff>=0.6", "pyyaml>=6"]
 socialfetch = "socialfetch.cli:main"
 
 [project.urls]
-Upstream = "https://github.com/ScrapeCreators/social-media-research-skills"
+Homepage = "https://github.com/Isha0206/open-social-research-skills"
+Repository = "https://github.com/Isha0206/open-social-research-skills"
 
 [tool.setuptools.packages.find]
 where = ["src"]

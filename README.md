@@ -3,11 +3,9 @@
 Free, open-source social media research skills for AI agents. Find outlier posts, screen influencers,
 mine comments, transcribe videos, tear down competitors and ads, with no paid scraping API.
 
-This is a fork of [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills).
-Those skills are MIT-licensed, but every workflow calls the paid ScrapeCreators API (100 free
-credits, then $47 per 25,000). Here the workflows stay and the data layer is replaced by
-**`socialfetch`**, a small Python CLI built on maintained open-source tools (instaloader, yt-dlp,
-faster-whisper) and official open APIs, with the agent's browser as a fallback.
+Every workflow gets its data from **`socialfetch`**, a small Python CLI built on maintained
+open-source tools (instaloader, yt-dlp, faster-whisper) and official open APIs, with the agent's
+browser as a fallback.
 
 Built by [@Isha0206](https://github.com/Isha0206) with Claude (Anthropic) as coding partner, and
 tested on a real 20-creator screening run.
@@ -18,7 +16,7 @@ tested on a real 20-creator screening run.
 
 | Skill | Use it when you want to... |
 |---|---|
-| [`social-data`](skills/social-data/) | Fetch public profiles, posts, comments, transcripts, ads (the data layer; replaces `scrapecreators-api`) |
+| [`social-data`](skills/social-data/) | Fetch public profiles, posts, comments, transcripts, ads (the data layer the other skills use) |
 | [`influencer-prospecting`](skills/influencer-prospecting/) | Build scored, spot-checked creator lists for a niche and market |
 | [`audience-research`](skills/audience-research/) | Judge whether a creator reaches your market, with confidence labels |
 | [`creator-profile-teardown`](skills/creator-profile-teardown/) | Understand why an account works, including its sponsored content |
@@ -80,24 +78,24 @@ Find outlier reels for @some.creator and explain the hooks.
 Which creators does @some.brand work with, and how do their sponsored posts perform?
 ```
 
-## Free vs paid: what changes
+## What it covers
 
-| Capability | ScrapeCreators skills (paid API) | This repo (free) |
-|---|---|---|
-| Instagram profile and recent posts | yes | yes; 12 posts without login, more with your own session |
-| Instagram comments | yes | with your session; browser otherwise |
-| TikTok profile and videos | yes | yes |
-| TikTok comments | yes | browser |
-| YouTube channels, videos, comments, search | yes | yes |
-| Transcripts (Reels, TikTok, Shorts, YouTube) | yes, server-side AI | yes, captions or local Whisper |
-| Meta Ad Library | yes | official API for ads that reached the EU; browser for others |
-| Google and LinkedIn ad libraries | yes | browser |
-| Reddit, X, LinkedIn, Facebook, Threads, Pinterest, Twitch | yes | browser |
-| Bluesky | yes | yes, official API |
-| Link-in-bio pages | five services | any page |
-| Audience demographics | TikTok, paid endpoint | not available; creator country and language hints only |
-| Metrics, outliers, fit scoring | the agent computes from raw JSON | built in and tested |
-| Cost | credits | free; you pay in rate limits and maintenance |
+| Capability | Support |
+|---|---|
+| Instagram profile and recent posts | 12 posts without login, more with your own session |
+| Instagram comments | with your session; browser otherwise |
+| TikTok profile and videos | yes |
+| TikTok comments | browser |
+| YouTube channels, videos, comments, search | yes |
+| Transcripts (Reels, TikTok, Shorts, YouTube) | captions, or local Whisper |
+| Meta Ad Library | official API for ads that reached the EU; browser for others |
+| Google and LinkedIn ad libraries | browser |
+| Reddit, X, LinkedIn, Facebook, Threads, Pinterest, Twitch | browser |
+| Bluesky | yes, official API |
+| Link-in-bio pages | any page |
+| Audience demographics | not available; creator country and language hints only |
+| Metrics, outliers, fit scoring | built in and tested |
+| Cost | free; you pay in rate limits and maintenance |
 
 ## Trade-offs, honestly
 
@@ -133,7 +131,8 @@ fictional `example.*` accounts).
 
 ## Credits
 
-Skill workflows adapted from [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) (MIT).
+Some skill workflows are adapted from MIT-licensed work; the original copyright notice is kept in
+[LICENSE](LICENSE).
 Built on [instaloader](https://github.com/instaloader/instaloader) (MIT), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense),
 [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT) and [curl_cffi](https://github.com/lexiforest/curl_cffi) (MIT).
-Not affiliated with ScrapeCreators or any platform.
+Not affiliated with or endorsed by any social media platform.

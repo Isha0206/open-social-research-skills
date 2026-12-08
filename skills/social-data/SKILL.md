@@ -11,7 +11,6 @@ compatibility: Needs Python 3.11+ and the socialfetch CLI from this repository; 
 allowed-tools: Bash, Read, Write, WebFetch, WebSearch
 metadata:
   version: "0.1.0"
-  replaces: scrapecreators-api (paid) from ScrapeCreators/social-media-research-skills
 ---
 
 # Social Data (free, open-source data layer)
